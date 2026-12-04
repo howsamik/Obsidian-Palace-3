@@ -1,4 +1,4 @@
-# Claude Prime | Obsidian Palace 3
+Obsidian Palace 3
 
 A memory vault for Claude, made by **@whysamik** (Instagram) · **@whysamik_** (Discord). This is version 3; version 4 adds a security gate, project folders, two tools and a guided first run. An independent project, not affiliated with Anthropic or Obsidian.
 
