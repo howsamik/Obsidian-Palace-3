@@ -1,6 +1,6 @@
 # Obsidian Palace 3
 
-A memory vault for Claude, made by **@whysamik** (Instagram) · **@whysamik_** (Discord). This is version 3; version 4 adds a security gate, project folders, two tools and a guided first run. An independent project, not affiliated with Anthropic or Obsidian.
+A memory vault for Claude, made by **@whysamik** (Instagram) · **@whysamik_** (Discord). This is version 3; [version 4](https://github.com/howsamik/Obsidian-Palace-4) adds a security gate, project folders, two tools and a guided first run. An independent project, not affiliated with Anthropic or Obsidian.
 
 Obsidian Palace 3 gives Claude a long-term memory that you own. It is a folder of plain Markdown notes (text files with light formatting) on your own computer. Claude reads the notes at the start of every chat and writes what it learns back into them. Over time it knows who you are, what you are working on, what you have already decided and why, and how you like things done, without you explaining it again.
 
